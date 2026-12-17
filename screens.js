@@ -432,7 +432,7 @@ function Settings() {
     el.append(c);
   }
   el.append(h('h2', { text: 'Данные' }), h('button', { class: 'btn bad block', text: 'Сбросить весь прогресс', onclick: () => modal(h('h3', { text: 'Точно сбросить?' }), h('p', { class: 'muted', text: 'Уровни, звёзды, серия и статистика будут удалены.' }), h('div', { class: 'btns' }, h('button', { class: 'btn bad', text: 'Сбросить', onclick: () => { localStorage.removeItem(KEY); location.reload(); } }), h('button', { class: 'btn', text: 'Отмена', onclick: closeModal }))) }),
-    h('p', { class: 'muted', style: 'text-align:center;margin-top:24px', text: `Мозгокачалка 1.3 · ${GAMES.length} игр · ${GAMES.reduce((a, g) => a + g.levels, 0)} уровней` }));
+    h('p', { class: 'muted', style: 'text-align:center;margin-top:24px', text: `Мозгокачалка 1.4 · ${GAMES.length} игр · ${GAMES.reduce((a, g) => a + g.levels, 0)} уровней` }));
   return el;
 }
 
